@@ -15,7 +15,7 @@ class Solution {
         long high = 2_000_000_000L;
         while(low < high) {
             long mid = low + (high - low) / 2;
-            long count = mid / a + mid / b + mid / c - mid / ab - mid / bc - mid / ac + mid / abc;
+            long count = mid/a + mid/b + mid/c - mid/ab - mid/bc - mid/ac + mid/abc;
             if(count < n) {
                 low = mid + 1;
             } else {
