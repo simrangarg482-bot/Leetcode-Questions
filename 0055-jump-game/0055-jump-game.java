@@ -1,16 +1,16 @@
 class Solution {
-    Boolean [] dp;
-    public boolean helper(int i, int[] nums, Boolean [] dp) {
-        if(i >= nums.length - 1) return true;
-        if(dp[i] != null) return dp[i];
-        for(int jump = 1; jump <= nums[i]; jump++) {
-            if(helper(i + jump, nums, dp))
-                return dp[i] = true;
-        }
-        return dp[i] = false;
-    }
     public boolean canJump(int[] nums) {
-        dp = new Boolean[nums.length];
-        return helper(0, nums, dp);
+        // initially the final position is the last index
+        int finalPosition = nums.length-1;
+        // start with yhe second last index
+        for(int idx = nums.length-2; idx>=0; idx--) {
+            // if you can reach the finalmposition from this index
+            // update the final position flag
+            if(idx + nums[idx]  >= finalPosition) {
+                finalPosition = idx;
+            }
+        }
+        // if we reach the first index then we can make the jump possible
+        return finalPosition == 0;
     }
 }
