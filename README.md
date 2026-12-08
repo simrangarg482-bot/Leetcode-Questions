@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0221-maximal-square) |
+| [0283-move-zeroes](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0312-burst-balloons) |
@@ -643,6 +644,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0763-partition-labels) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
