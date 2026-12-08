@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0079-word-search) |
@@ -445,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0070-climbing-stairs) |
@@ -858,6 +860,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0376-wiggle-subsequence](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0376-wiggle-subsequence) |
 | [0402-remove-k-digits](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0402-remove-k-digits) |
