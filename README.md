@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1710-maximum-units-on-a-truck) |
 | [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
 | [1765-map-of-highest-peak](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1765-map-of-highest-peak) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1986-minimum-number-of-work-sessions-to-finish-the-tasks](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1986-minimum-number-of-work-sessions-to-finish-the-tasks) |
 | [1992-find-all-groups-of-farmland](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [2050-parallel-courses-iii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/2050-parallel-courses-iii) |
