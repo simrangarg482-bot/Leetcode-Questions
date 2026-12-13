@@ -423,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/2014-longest-subsequence-repeated-k-times) |
