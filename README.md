@@ -388,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0058-length-of-last-word) |
+| [0072-edit-distance](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0093-restore-ip-addresses) |
@@ -502,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0097-interleaving-string) |
