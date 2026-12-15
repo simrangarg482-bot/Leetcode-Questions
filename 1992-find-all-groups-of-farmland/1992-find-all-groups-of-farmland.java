@@ -1,26 +1,26 @@
 class Solution {
-    public int[] dfs(int[][] land, int row, int col) {
-        int m = land.length;
-        int n = land[0].length;
-        if (row < 0 || row >= m || col < 0 || col >= n || land[row][col] != 1) {
-            return new int[]{row - 1, col - 1};
-        }
-        land[row][col] = 0;
-        int[] down = dfs(land, row + 1, col);
-        int[] right = dfs(land, row, col + 1);
-        return new int[]{Math.max(down[0], right[0]), Math.max(down[1], right[1])};
-    }
-
     public int[][] findFarmland(int[][] land) {
         int m = land.length;
         int n = land[0].length;
         List<int[]> result = new ArrayList<>();
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                if (land[i][j] == 1) {
-                    int[] end = dfs(land, i, j);
-                    result.add(new int[]{i, j, end[0], end[1]});
+        for (int r = 0; r < m; r++) {
+            for (int c = 0; c < n; c++) {
+                // Skip forested cells (0) or cells that are part of an already-found group
+                if (land[r][c] == 0 || (r > 0 && land[r - 1][c] == 1) || (c > 0 && land[r][c - 1] == 1)) {
+                    continue;
                 }
+                // (r, c) is guaranteed to be the top-left corner of a rectangle
+                int r2 = r;
+                int c2 = c;
+                // Walk down to find the bottom boundary
+                while (r2 + 1 < m && land[r2 + 1][c] == 1) {
+                    r2++;
+                }
+                // Walk right to find the right boundary
+                while (c2 + 1 < n && land[r][c2 + 1] == 1) {
+                    c2++;
+                }
+                result.add(new int[]{r, c, r2, c2});
             }
         }
         return result.toArray(new int[result.size()][]);
