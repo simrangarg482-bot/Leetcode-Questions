@@ -384,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0010-regular-expression-matching) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0020-valid-parentheses) |
@@ -499,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0032-longest-valid-parentheses) |
@@ -712,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0031-next-permutation](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0031-next-permutation) |
 | [0234-palindrome-linked-list](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0283-move-zeroes) |
@@ -1236,4 +1239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0295-find-median-from-data-stream) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
