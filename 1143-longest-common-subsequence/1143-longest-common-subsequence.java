@@ -1,24 +1,36 @@
+// print longest common subsequence
 class Solution {
-    public int helper(StringBuilder s1, StringBuilder s2, int m, int n, int [][] dp) {
-        if(m < 0 || n < 0) return 0;
-        if(dp[m][n] != -1) return dp[m][n];
-        if(s1.charAt(m) == s2.charAt(n)) {
-            return dp[m][n] = 1 + helper(s1, s2, m-1, n-1, dp);
-        } else {
-            return dp[m][n] = Math.max(helper(s1, s2, m-1, n, dp) , helper(s1, s2, m, n-1, dp));
-        }
-    }
     public int longestCommonSubsequence(String text1, String text2) {
         StringBuilder s1 = new StringBuilder(text1);
         StringBuilder s2 = new StringBuilder(text2);
         int m = s1.length();
         int n = s2.length();
-        int [][] dp = new int[m][n];
-        for(int i=0; i<dp.length; i++) {
-            for(int j=0; j<dp[0].length; j++) {
-                dp[i][j] = -1;
+        int [][] dp = new int[m+1][n+1];
+        for(int i=1; i<=m; i++) {
+            for(int j=1; j<=n; j++) {
+                if(s1.charAt(i-1) == s2.charAt(j-1)) {
+                    dp[i][j] = 1 + dp[i-1][j-1];
+                } else {
+                    dp[i][j] = Math.max(dp[i-1][j] , dp[i][j-1]);
+                }
             }
         }
-        return helper(s1, s2, m-1, n-1, dp);
+        StringBuilder sb = new StringBuilder("");
+        int i = m;
+        int j = n;
+        while(i > 0 && j > 0) {
+                if(s1.charAt(i-1) == s2.charAt(j-1)) {
+                    sb.append(s1.charAt(i-1));
+                    i--;
+                    j--;
+                }
+                else {
+                    if(dp[i-1][j] > dp[i][j-1]) i--;
+                    else j--;
+                }
+            }
+        sb.reverse();
+        System.out.print(sb);
+        return dp[m][n];
     }
 }
