@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0140-word-break-ii) |
 | [0174-dungeon-game](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0174-dungeon-game) |
@@ -715,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0231-power-of-two) |
 | [0473-matchsticks-to-square](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0473-matchsticks-to-square) |
