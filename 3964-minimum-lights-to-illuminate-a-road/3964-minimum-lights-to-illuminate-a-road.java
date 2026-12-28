@@ -21,12 +21,12 @@ class Solution {
                 cnt++;
             } 
             else {
-                ans += (cnt + 2) / 3;
+                ans += (int) Math.ceil(cnt / 3.0);
                 cnt = 0;
             }
         }
         // Handle remaining dark positions
-        ans += (cnt + 2) / 3;
+        ans += (int) Math.ceil(cnt / 3.0);
         return ans;
     }
 }
