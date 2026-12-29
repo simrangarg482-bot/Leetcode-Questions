@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0605-can-place-flowers) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0690-employee-importance](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0695-max-area-of-island) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0684-redundant-connection) |
+| [0690-employee-importance](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0733-flood-fill) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0684-redundant-connection) |
+| [0690-employee-importance](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0733-flood-fill) |
@@ -365,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
+| [0690-employee-importance](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0740-delete-and-earn) |
@@ -857,6 +861,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0690-employee-importance](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0690-employee-importance) |
 | [0700-search-in-a-binary-search-tree](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/simrangarg482-bot/Leetcode-Questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
